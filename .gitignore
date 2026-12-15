@@ -1,0 +1,15 @@
+# Generated packages and private diagnostic output
+/dist/
+RS3 Log Reports/
+BetterUI.txt
+Jagex-review.txt
+*.log
+*.log.*
+*.db*
+*.sqlite*
+*.ips
+*.dmp
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/

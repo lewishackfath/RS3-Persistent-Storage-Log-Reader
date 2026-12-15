@@ -1,0 +1,34 @@
+Could not read the previous assignment.
+Cannot read task data. Previous assignment will retry.
+Could not save the previous assignment. Available this session only.
+Could not read the saved view. Using the default.
+Could not save the view. Change applies this session.
+Could not read Grim Gem preference. Using the default.
+Could not read War's Portal Attunement preference. Using the default.
+Could not save Grim Gem preference. Change applies this session.
+Could not save War's Portal Attunement preference. Change applies this session.
+Could not apply the grid preference. Reload the plugin.
+Panel closed. Reopen it to retry.
+A control failed. Reopen the panel.
+Row layout changed. Using previews until the next opening.
+Direct selection unavailable. Using previews.
+Picker failed. Using the original list.
+Could not highlight the original row.
+Cannot read the list. Using the original interface.
+Client limited the frame. Keeping compact size.
+Unrecognised list layout. Waiting for the original rows.
+Frame did not match. Keeping the standard list.
+Task list or title is restricted.
+Task list layers have changed.
+Task title did not match.
+Task list exceeded the component limit.
+Unexpected task label or slot.
+Duplicate task labels or slots.
+Task row sizes or positions did not match.
+Task rows overlap.
+Native drag guides unavailable.
+Keeping the compact layout.
+A sprite is unavailable. Showing the name only.
+RSprite could not display a background. Showing the name only.
+Could not draw a model. Showing the background only.
+Portrait failed. Showing the name only.
